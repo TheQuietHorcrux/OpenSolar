@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pvlib
+pandas
+numpy
+requests

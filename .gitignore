@@ -1,0 +1,11 @@
+# Python virtual environment
+WingleSolar/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node / frontend
+pv-modeler/node_modules/
+pv-modeler/dist/
+pv-modeler/.env
